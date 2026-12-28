@@ -114,6 +114,8 @@
 - [Doodad](https://doodad.dev/) - A collection of pattern, texture, and graphic generators.
 - [Capsule 2027](https://viral-capsule-b057.pages.dev) - Free New Year capsule: 12 month doors open at 2027-01-01T00:00:00Z.
 
+- [SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names) - Tactile 3D browser wheel spinner powered by Web Crypto randomness, customizable palettes, and an OBS overlay mode with no login.
+
 ## Blogs & Magazines
 
 - [The HTML Review](https://thehtml.review/03/) - A literary publication where the web itself becomes part of the writing.
