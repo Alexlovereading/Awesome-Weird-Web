@@ -6,6 +6,14 @@
     <description>New links from Awesome Weird Web.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/Awesome-Weird-Web/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>SpinWheelSocial</title>
+      <link>https://spinwheelsocial.com/wheel-of-names</link>
+      <guid isPermaLink="true">https://spinwheelsocial.com/wheel-of-names</guid>
+      <description>Tactile 3D browser wheel spinner powered by Web Crypto randomness, customizable palettes, and an OBS overlay mode with no login.</description>
+      <category>Tools</category>
+      <pubDate>Mon, 28 Dec 2026 09:08:01 GMT</pubDate>
+    </item>
+    <item>
       <title>Bopbop</title>
       <link>https://www.bopbop.toys/</link>
       <guid isPermaLink="true">https://www.bopbop.toys/</guid>
